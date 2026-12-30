@@ -1,0 +1,14 @@
+# ISOs e artefactos de build nunca entram neste repo
+*.iso
+*.img
+*.sfs
+*.qcow2
+*.vdi
+*.vmdk
+
+# Temporários
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
