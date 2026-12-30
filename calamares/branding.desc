@@ -1,0 +1,45 @@
+# ============================================================
+# EXEMPLO — POR EXTRAIR DA ISO. NÃO é o branding real.
+# Montado em 2026-12-30 só para reservar estrutura/formato.
+# Substituir pela extração real de usr/share/calamares/branding/
+# da ISO Aqua atual antes de qualquer uso numa build.
+# ============================================================
+---
+componentName: aqua
+
+welcomeStyleCalamares: false
+welcomeExpandingLogo: true
+welcomeAtBottom: true
+
+windowExpanding: normal
+windowSize: 800px,520px
+windowPlacement: center
+
+sidebar: widget
+navigation: widget
+
+strings:
+    productName:         Aqua
+    shortProductName:    Aqua
+    version:             "por definir"
+    shortVersion:        "por definir"
+    versionedName:       Aqua
+    shortVersionedName:  Aqua
+    bootloaderEntryName: Aqua
+    productUrl:          ""
+    supportUrl:          ""
+    knownIssuesUrl:      ""
+    releaseNotesUrl:     ""
+
+images:
+    productLogo:         "logo.png"
+    productIcon:         "logo.png"
+    productWelcome:      "welcome.png"
+
+slideshow: "show.qml"
+
+style:
+   sidebarBackground:    "#0b2a3a"
+   sidebarText:          "#ffffff"
+   sidebarTextSelect:    "#7fd4e8"
+   sidebarTextHighlight: "#123c52"
