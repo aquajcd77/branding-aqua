@@ -6,14 +6,12 @@ wallpapers e (quando extraído) o branding do instalador Calamares.
 
 ![Ícone Aqua](logo/icone-aqua.webp)
 
-> **Estado honesto (2026-12-30): preparado localmente, ainda não publicado.**
-> Este repositório foi montado localmente a partir dos assets já aprovados
+> **Estado honesto (2026-12-30): publicado na org aquajcd77.**
+> Este repositório foi montado a partir dos assets já aprovados
 > nas builds Aqua (origem exata de cada ficheiro em `ORIGENS.md`). Faz parte
-> do plano de organização com repositórios separados por componente
-> (org Aqua, GNOME primeiro), mas **ainda não foi publicado no GitHub**:
-> o nome da organização está por escolher por José (o nome «Aqua» já está
-> ocupado) e nenhuma build comum AquaJCd77 está fechada. Não há aqui ISOs
-> nem links de download.
+> da organização com repositórios separados por componente
+> (GNOME primeiro). Nenhuma build comum AquaJCd77 está fechada ainda.
+> Não há aqui ISOs nem links de download.
 
 ## Branding atual: só «Aqua»
 
@@ -62,7 +60,6 @@ Regras de identidade que estes assets seguem:
 
 ## Pendentes
 
-- Escolher o nome da organização no GitHub (decisão de José) e só depois publicar.
 - Extrair o branding Calamares real da ISO atual e substituir o exemplo.
 - Confirmar se entram aqui também os wallpapers novos adicionados às builds
   mais recentes para lá dos 13 incluídos.
@@ -70,6 +67,5 @@ Regras de identidade que estes assets seguem:
 
 ## Licença
 
-**Por decidir** por José Correia e Daniel Azevedo antes de qualquer
-publicação. Até lá, nenhuma licença é concedida por este repositório e
-não há ficheiro `LICENSE`.
+**Por decidir** por José Correia e Daniel Azevedo. Até lá, nenhuma
+licença é concedida por este repositório e não há ficheiro `LICENSE`.
